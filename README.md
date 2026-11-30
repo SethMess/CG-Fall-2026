@@ -109,6 +109,7 @@ Late assignments will be graded out of 70%. See [Rules](Rules.md) for the full a
 [13 Texture Mapping](slides/13%20-%20Texture%20Mapping.pdf)</br>
 [14 Parametrization](slides/14%20-%20Parametrization.pdf)</br>
 [Extra Image Generation](slides/Extra%20-%20Image%20Generation.pdf)</br>
+[15 Final](slides/15%20-%20Final.pdf)</br>
 
 ## Assignments
 
